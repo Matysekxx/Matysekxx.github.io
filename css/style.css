@@ -1,3 +1,27 @@
+.skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  color: #000;
+}
+
+:focus-visible {
+  outline: 3px solid #0b57d0;
+  outline-offset: 3px;
+}
+
 @media (min-width: 40em) {
   /* TODO */
 }
