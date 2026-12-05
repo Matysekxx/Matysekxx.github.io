@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
-  <title>TODO: Jméno Příjmení – osobní stránka</title>
+  <title>Matěj Chaloupka – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
-    <h1>TODO: Jméno Příjmení</h1>
+    <h1>Matěj Chaloupka</h1>
     <p>TODO: jedna věta o vás.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
@@ -24,29 +24,98 @@
     </nav>
   </header>
 
-  <main id="obsah">
+  <main id="obsah" tabindex="-1">
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
       <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
            a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
       -->
-      <p>TODO: pár vět o vás.</p>
+      <figure>
+        <img src="img/profile.jpg" alt="portrét">
+        <figcaption></figcaption>
+      </figure>
+      <p>
+        👀 Interested in programming, games and new technologies <br>
+        🌱 Currently learning Game & Application Development 🎮📱<br>
+        💞️ Looking to collaborate on fun or educational projects <br>
+        😄 Pronouns: he/him <br>
+        ⚡ Fun fact: I enjoy creating things that challenge me and help me grow <br>
+      </p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
+
       <article class="card">
-        <h3>TODO: název projektu</h3>
-        <p>TODO: stručný popis projektu.</p>
+        <h3>BeatBounce</h3>
+        <figure>
+          <img src="img/beatbounce.png" alt="Ukázka projektu BeatBounce">
+          <figcaption></figcaption>
+        </figure>
+        <p><strong>Rytmická hra (Java 25, Maven):</strong> Dynamická, procedurálně generovaná hra, která pomocí real-time DSP analýzy přemění libovolnou hudební skladbu v unikátní 3D dráhu. Hráč ovládá kouli a načasováním pohybů reaguje na detekované beaty a frekvenční změny hudby. Vzniklo jako ročníkový projekt 2. ročníku na SPŠE Ječná.</p>
       </article>
+
+      <article class="card">
+        <h3>IRIS</h3>
+        <figure>
+          <img src="img/iris.png" alt="Ukázka kódu v jazyce IRIS">
+          <figcaption></figcaption>
+        </figure>
+        <p><strong>Vlastní skriptovací a systémový jazyk (C++, AsmJit):</strong> Rychlý jazyk postavený na registrovém bytecode VM a x86_64 JIT kompilátoru. Nabízí čistou syntaxi a přímé C/C++ FFI rozhraní bez zbytečné režie.</p>
+      </article>
+
+      <article class="card">
+        <h3>Leaf</h3>
+        <figure>
+          <img src="img/leaf.png" alt="Ukázka projektu Leaf">
+          <figcaption></figcaption>
+        </figure>
+        <p><strong>LangChain Extended Agent Framework (Go, Java, Spring Boot):</strong> Lokální multi-agentní orchestrátor pro vývojáře, který spojuje rychlé terminálové rozhraní v Go (Bubble Tea) s robustním backendem v Javě (LangChain4j). Umožňuje koordinovat více AI agentů s podporou lokálních i cloudových modelů.</p>
+      </article>
+
+      <article class="card">
+        <h3>duo-cli</h3>
+        <figure>
+          <img src="img/duocli.png" alt="Ukázka terminálového klienta duo-cli">
+          <figcaption></figcaption>
+        </figure>
+        <p><strong>Terminálový klient pro Duolingo (Python):</strong> Rychlý a bezpečný CLI nástroj pro procvičování jazyků přímo z příkazové řádky, vybavený automatizovaným výukovým enginem a sledováním denního streaku.</p>
+      </article>
+
+      <article class="card">
+        <h3>SpseCourseAdvisor</h3>
+        <figure>
+          <img src="img/spsejecnaadvisor.png" alt="Ukázka aplikace SpseCourseAdvisor">
+          <figcaption></figcaption>
+        </figure>
+        <p><strong>Aplikace pro výběr oboru na SPŠE Ječná (Java 17 Swing):</strong> Interaktivní dotazník, který byl použit na veletrhu středních škol na Vyšehradě (2025). Na základě odpovědí od studentů vyhodnotí jejich předpoklady a doporučí vhodný obor (Informační technologie nebo Elektrotechnika a robotika).</p>
+      </article>
+
+      <article class="card">
+        <h3>Aftermath</h3>
+        <figure>
+          <img src="img/aftermath.png" alt="Ukázka projektu Aftermath">
+          <figcaption></figcaption>
+        </figure>
+        <p><strong>Multiplayer TUI RPG (C++17, FTXUI, Java 21, Spring Boot, WebSocket):</strong> Multiplayer hra v reálném čase zasazená do postapokalyptického pražského metra v roce 2100. Autoritaivní server v Javě řeší herní logiku, souboje, ekonomiku a AI, zatímco lehký terminálový klient v C++ vykresluje mapu a inventář přes FTXUI.</p>
+      </article>
+
+      <article class="card">
+        <h3>RealEngine</h3>
+        <figure>
+          <img src="img/realengine.png" alt="Ukázka projektu RealEngine">
+          <figcaption></figcaption>
+        </figure>
+        <p><strong>Vlastní 2D herní engine a platformovka (Java Swing):</strong> Umožňuje vytvářet 2D hry s dynamickým načítáním map z `.png` obrázků podle barev pixelů. Obsahuje fyziku, kolize, kameru, systém entit (různé typy nepřátel), interaktivní objekty (pružíny, teleporty, checkpointy), ukládání nejlepších časů a vlákna pro hudbu na pozadí.</p>
+      </article>
+
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>TODO: popisek tabulky</caption>
+        <caption>Moje dovednosti</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
@@ -55,8 +124,40 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">TODO: dovednost</th>
-            <td>TODO: úroveň</td>
+            <th scope="row">Java (Spring Boot, LibGDX, Swing, LangChain4j)</th>
+            <td>Pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">C++ (FTXUI, raylib, AsmJit, Unreal Engine)</th>
+            <td>Pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">C# (Unity)</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Python (Selenium, FastAPI)</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Go</th>
+            <td>Základy</td>
+          </tr>
+          <tr>
+            <th scope="row">Kotlin</th>
+            <td>Základy</td>
+          </tr>
+          <tr>
+            <th scope="row">JavaScript, HTML, CSS</th>
+            <td>Základy</td>
+          </tr>
+          <tr>
+            <th scope="row">Databáze (PostgreSQL)</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Nástroje a build systémy (Git, Maven, Gradle, CMake)</th>
+            <td>Středně pokročilý</td>
           </tr>
         </tbody>
       </table>
@@ -65,15 +166,15 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:TODO">TODO</a></p>
+        <p>E-mail: <a href="mailto:chaloupkamatej1353@gmail.com">chaloupkamatej1353@gmail.com</a></p>
+        <p>Github: <a href="https://github.com/Matysekxx">Matysekxx</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>© TODO: rok a jméno</p>
+    <p>©2026 Matěj Chaloupka</p>
   </footer>
 </body>
 </html>
