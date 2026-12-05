@@ -1,11 +1,23 @@
 
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --text: #1a1a1a;
+  --link: #0b57d0;
+  --border: #d0d0d0;
+  --table-border: #767676;
+  --skip-bg: #ffffff;
+  --skip-text: #000000;
+}
+
 body {
   margin: 0 auto;
   max-width: 70rem;
   padding: 1rem;
   font: 1rem/1.6 system-ui, sans-serif;
-  color: #1a1a1a;
-  background: #fff;
+  color: var(--text);
+  background: var(--bg);
   overflow-wrap: break-word;
 }
 
@@ -25,7 +37,7 @@ p, ul, ol, figure, table, address {
 }
 
 a {
-  color: #0b57d0;
+  color: var(--link);
 }
 
 img {
@@ -48,7 +60,8 @@ main > section {
 
 .card {
   padding: 1rem;
-  border: 1px solid #d0d0d0;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 0.5rem;
 }
 
@@ -59,7 +72,7 @@ table {
 
 th, td {
   padding: 0.5rem;
-  border: 1px solid #767676;
+  border: 1px solid var(--table-border);
   text-align: left;
 }
 
@@ -78,12 +91,12 @@ th, td {
   left: 0;
   z-index: 100;
   padding: 0.5rem 1rem;
-  background: #fff;
-  color: #000;
+  background: var(--skip-bg);
+  color: var(--skip-text);
 }
 
 :focus-visible {
-  outline: 3px solid #0b57d0;
+  outline: 3px solid var(--link);
   outline-offset: 3px;
 }
 
@@ -101,7 +114,14 @@ th, td {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #121212;
+    --surface: #1a1f25;
+    --text: #f1f5f9;
+    --link: #93c5fd;
+    --border: #2d3748;
+    --table-border: #4a5568;
+    --skip-bg: #09111a;
+    --skip-text: #ffffff;
   }
 }
 
