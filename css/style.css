@@ -350,3 +350,13 @@ footer {
     outline-offset: 3px;
   }
 }
+
+@media (forced-colors: active) and (prefers-contrast: more) {
+  .card, nav a, th, td, .skip-link:focus {
+    border-width: 3px;
+  }
+
+  :focus-visible {
+    outline-width: 4px;
+  }
+}
