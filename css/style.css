@@ -158,7 +158,40 @@ th, td {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --text: #000000;
+    --link: #003399;
+    --border: #000000;
+    --table-border: #000000;
+  }
+
+  body, header, main, section, footer, .card {
+    background-image: none;
+  }
+
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  .card, th, td {
+    border-width: 2px;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --surface: #0a0a0a;
+    --text: #ffffff;
+    --link: #99ccff;
+    --border: #ffffff;
+    --table-border: #ffffff;
+    --skip-bg: #000000;
+    --skip-text: #ffffff;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
