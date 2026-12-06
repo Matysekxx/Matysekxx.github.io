@@ -63,6 +63,23 @@ nav ul {
   list-style: none;
 }
 
+nav a {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+  border-color: var(--link);
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
 main > section {
   margin-bottom: 2rem;
 }
@@ -212,7 +229,7 @@ th, td {
     text-underline-offset: 0.15em;
   }
 
-  .card, th, td {
+  .card, th, td, nav a {
     border-width: 2px;
   }
 }
@@ -245,7 +262,7 @@ th, td {
     transition-duration: 0.01ms !important;
   }
 
-  .card:hover {
+  .card:hover, nav a:hover {
     transform: none;
   }
 }
