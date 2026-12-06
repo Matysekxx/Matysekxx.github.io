@@ -6,7 +6,12 @@ html {
 :root {
   color-scheme: light dark;
   --bg: #ffffff;
+  --bg-gradient:
+    radial-gradient(60rem 40rem at 10% -10%, #dbe9ff 0%, transparent 60%),
+    radial-gradient(50rem 35rem at 110% 110%, #eeddff 0%, transparent 55%);
+  --bg-pattern: radial-gradient(circle, rgba(26, 26, 26, 0.14) 0 1px, transparent 1.5px);
   --surface: #ffffff;
+  --surface-glass: rgba(255, 255, 255, 0.7);
   --text: #1a1a1a;
   --link: #0b57d0;
   --border: #d0d0d0;
@@ -21,7 +26,9 @@ body {
   padding: 1rem;
   font: 1rem/1.6 system-ui, sans-serif;
   color: var(--text);
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image: var(--bg-gradient), var(--bg-pattern);
+  background-size: auto, 1.5rem 1.5rem;
   overflow-wrap: break-word;
 }
 
@@ -108,9 +115,11 @@ main > section {
 
 .card {
   padding: 1.25rem;
-  background: var(--surface);
+  background: var(--surface-glass);
   border: 1px solid var(--border);
   border-radius: 0.75rem;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
   animation: card-fade-in 0.4s ease-out both;
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
@@ -226,7 +235,12 @@ footer {
 
 :root {
     --bg: #121212;
+    --bg-gradient:
+      radial-gradient(60rem 40rem at 10% -10%, #1b2b47 0%, transparent 60%),
+      radial-gradient(50rem 35rem at 110% 110%, #2b1f40 0%, transparent 55%);
+    --bg-pattern: radial-gradient(circle, rgba(241, 245, 249, 0.12) 0 1px, transparent 1.5px);
     --surface: #1a1f25;
+    --surface-glass: rgba(26, 31, 37, 0.7);
     --text: #f1f5f9;
     --link: #93c5fd;
     --border: #2d3748;
@@ -243,7 +257,9 @@ footer {
 
 :root {
     --bg: #ffffff;
+    --bg-gradient: none;
     --surface: #ffffff;
+    --surface-glass: #ffffff;
     --text: #000000;
     --link: #003399;
     --border: #000000;
@@ -272,7 +288,9 @@ footer {
 
 :root {
     --bg: #000000;
+    --bg-gradient: none;
     --surface: #0a0a0a;
+    --surface-glass: #0a0a0a;
     --text: #ffffff;
     --link: #99ccff;
     --border: #ffffff;
@@ -299,7 +317,15 @@ footer {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  body {
+    background-image: none;
+  }
+
+  .card {
+    background: var(--surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
