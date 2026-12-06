@@ -329,5 +329,24 @@ footer {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card, nav a, th, td {
+    border: 2px solid CanvasText;
+  }
+
+  .card:hover, nav a:hover {
+    border-color: Highlight;
+  }
+
+  .skip-link:focus {
+    border: 2px solid CanvasText;
+  }
+
+  a:hover {
+    opacity: 1;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
 }
