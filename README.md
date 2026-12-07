@@ -1,6 +1,8 @@
 # Osobní stránka
 
-Statická osobní stránka Matěje Chaloupky postavená na HTML a CSS.
+Statická osobní webová stránka Matěje Chaloupky postavená na HTML a CSS. Stránka obsahuje sekce O mně, Projekty, Dovednosti a Kontakt a slouží jako jednoduché portfolio.
+
+**Nasazená verze:** [matysekxx.github.io](https://matysekxx.github.io/)
 
 ## Media rules
 
